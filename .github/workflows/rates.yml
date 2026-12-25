@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "23 16 * * 1-5"
   workflow_dispatch:
+  push:
+    paths: ["scripts/update-rates.mjs", ".github/workflows/rates.yml"]
 permissions:
   contents: write
 concurrency: rates
